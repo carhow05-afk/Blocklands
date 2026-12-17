@@ -1,4 +1,4 @@
-const CACHE = 'blocklands-v3:' + self.registration.scope;
+const CACHE = 'blocklands-v4:' + self.registration.scope;
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
